@@ -455,3 +455,184 @@ export default function App() {
 }
         `,
 }
+
+export const pembandingCode = {
+    "/App.js": `import 'primeflex/primeflex.css'
+import "primereact/resources/themes/lara-light-blue/theme.css";
+import './App.scss'
+import { useState } from 'react'
+import { Button } from 'primereact/button'
+
+export default function App() {
+  let kucingTempe="https://image.idntimes.com/post/20250314/img-20250314-180841-a43030d99cecab64b6cadbf3e9f366d5.jpg"
+  let kucingNimbang="https://cdn0-production-images-kly.akamaized.net/7bzMmfYPllHEg3oepuarn7i_pNQ=/1280x720/smart/filters:quality(75):strip_icc()/kly-media-production/medias/4902044/original/068577600_1721980955-hghgjhj.jpg"
+  let citler="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLKQWf9dacC6XsoWyeP4WW5jYIK3d30270LQ&s"
+  let sosok="https://cdn.britannica.com/58/129958-050-C0EF01A4/Adolf-Hitler-1933.jpg"
+  let kucingDanAnjing="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9IkEQGcjELfqsYe6KbQv_ACixvorMQnCHOA&s"
+  let kucingKucingan="https://instagram.fmdc3-1.fna.fbcdn.net/v/t51.82787-15/626059374_17899392594377222_7124107950216745801_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&ig_cache_key=MzgyMjMxODU2NDQ2MDk2NDE1Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6InhwaWRzLjEwODB4MTA4MC5zZHIuQzMifQ%3D%3D&_nc_ohc=UrzJppXg5K8Q7kNvwHLj_sa&_nc_oc=AdqVRJfYoOWlSOCf-b0OCj1oQh0WPKqJK19wqTuk5etBsn4d3RMfU-sl1GCOgYGV5Is&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fmdc3-1.fna&_nc_gid=PVX2I-4KB1u7ATTQyu55pg&_nc_ss=7a22e&oh=00_Af5HPb55NzhyDl5m3MBhgAXY1zJodVD5QUpb16vjxbqdsA&oe=69FA7DD7"
+  
+  const cekFoto1 = () => {
+    const kucing=true    //ada kucing
+    const anjing=true    //ada anjing
+    //dia bakal bilang betul kalo ada satu/lebih/samua ada
+    return kucing || anjing ? 'Benar' : 'Salah'
+  }
+
+  const cekFoto2 = () => {
+    const kucing=true    //ada kucing
+    const anjing=false   //nda ada anjing
+    //dia bakal bilang betul kalo samua ada
+    return kucing && anjing ? 'Benar' : 'Salah'
+  }
+
+  return (
+    <div>
+        <div className="border-1 border-gray-300 p-1">
+            <img className="w-6" src={kucingTempe} />
+            <span>Apakah Tempe goreng = Tempe goreng tepung ?</span>
+            <span className="-mt-2">{'tempe goreng' === 'tempe goreng tepung' ? 'Benar' : 'Salah'}</span>
+            <span>Apakah Tempe goreng ≠ Tempe goreng tepung ?</span>
+            <span className="-mt-2">{'tempe goreng' !== 'tempe goreng tepung' ? 'Benar' : 'Salah'}</span>
+        </div>
+        <div className="border-1 border-gray-300 p-1">
+            <img className="w-6" src={kucingNimbang} />
+            <span>apakah 5.1 lebih gendut dari 9.1?</span>
+            <span className="-mt-2">{5.1>9.1 ? 'Ya, Kucing putih Gendoot' : 'Tidak, Kicik kasiang'}</span>
+            <span>apakah 5.1 lebih kicik dari 9.1?</span>
+            <span className="-mt-2">{5.1<9.1 ? 'Ya, Kucing putih Gendoot' : 'Tidak, Kicik kasiang'}</span>
+        </div>
+        <div className="border-1 border-gray-300 p-1">
+            <span>Kutuklah sosok dibawah ini menjadi kucing!</span>
+            <img className="w-6" src={sosok} />
+        </div>
+        <div className="border-1 border-gray-300 p-1">
+            <img className="w-6" src={kucingDanAnjing} />
+            <span>Apakah foto ini ada kucing ?</span>
+            <span className="-mt-2">{cekFoto1()}</span>
+        </div>
+        <div className="border-1 border-gray-300 p-1">
+            <img className="w-6" src={kucingKucingan} />
+            <span>Apakah foto ini ada anjing ?</span>
+            <span className="-mt-2">{cekFoto2()}</span>
+        </div>
+    </div>
+  );
+}
+        `,
+    "/App.scss": `div{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    padding-top: 2rem;
+
+    span{
+        color: black;
+        font-weight: bold;
+        font-size: 1rem;
+    }
+    .p-button-label{
+        pointer-events: none;
+    }
+}
+        `,
+}
+
+export const jenisDataCode = {
+    "/App.js": `import 'primeflex/primeflex.css'
+import "primereact/resources/themes/lara-light-blue/theme.css";
+import './App.scss'
+import { useState } from 'react'
+import { Button } from 'primereact/button'
+import { InputText } from 'primereact/inputtext'
+
+export default function App() {
+  //objek p isi biasanya data dari 1 objek, misalnya data diri Aliya
+  const [iniObjek, setIniObjek] = useState({
+    nama: 'Aliya',
+    umur: 26,
+    makes: 'coklat dan gorengan',
+    mikes: 'kopi susu',
+    favorite: 'Aldo'
+  })
+  
+  //array boleh cm isi kumpulan data raw rupa 'apel', 'rambutan', 'pisang'
+  //boleh le isi kumpulan objek, di bawah kt isi pake kumpulan objek
+  const [iniArray, setIniArray] = useState([
+    {
+        nama: 'Aliya',
+        umur: 26,
+        makes: 'coklat dan gorengan',
+        mikes: 'kopi susu',
+        favorite: 'Aldo',
+    },
+    {
+        nama: 'Aldo',
+        umur: 26,
+        makes: 'yang nd manis skali, terong santan, ikang alus sous, sayor paku',
+        mikes: 'kopi yg nd manis skali, mr nmau kalo itu itu terus',
+        favorite: 'sapa do nga p favorite dang Aldokun?',
+    }
+  ])
+  //jadi di dalam iniArray, ada 2 objek, for akses objek pertama, dp cara pangge iniArray[0]
+  //kalo pangge iniArray[1], otomatis yg 'kaluar' Aldo, h3h3
+
+  const [iniString, setIniString] = useState('ya, cm teks biasa')
+  const [iniNumber, setIniNumber] = useState(59)
+  const [iniBool, setIniBool] = useState(false) //Bool itu kependekan dari Boolean ee, bkg silit
+
+  return (
+    <div>
+        <div className="border-1 border-gray-300 p-2">
+            Cara pake objek:
+            <span>Nama: {iniObjek.nama}</span>
+            <span>Umur: {iniObjek.umur}</span>
+            <span>Favorite: {iniObjek.favorite}</span>
+        </div>
+        <div className="border-1 border-gray-300 p-2">
+            Cara pake array:
+            <span>Nama: {iniArray[1].nama}</span>
+            <span>Umur: {iniArray[1].umur}</span>
+            <span>Favorite: {iniArray[1].favorite}</span>
+        </div>
+        <div className="border-1 border-gray-300 p-2">
+            Cara pake string, number, dg bool sama:
+            <span>String: {iniString}</span>
+            <span>Number: {iniNumber}</span>
+            <span>Bool: {iniBool}</span>
+            <span className="font-normal">Bool nd muncul karna biasanya cm ja pake for memastikan ada ato nda</span>
+            <span className="font-normal">Kalo pake ternary, dia pastikan bool true ato false:</span>
+            <span>{iniBool ? 'Dp isi True' : 'Dp isi False'}</span>
+        </div>
+    </div>
+  );
+}
+        `,
+    "/App.scss": `div{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: .5rem;
+
+    >div{
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        margin: 2rem 0;
+        .p-inputtext{
+            width: 5rem;
+        }
+    }
+
+    span{
+        color: black;
+        font-weight: bold;
+        font-size: 1rem;
+    }
+}
+        `,
+}
