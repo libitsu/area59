@@ -1,0 +1,31 @@
+{
+  "files": {
+    "main.css": "/area59/static/css/main.9e384dc8.css",
+    "main.js": "/area59/static/js/main.0f9001c8.js",
+    "static/js/207.3523d9fc.chunk.js": "/area59/static/js/207.3523d9fc.chunk.js",
+    "static/js/967.fbd51279.chunk.js": "/area59/static/js/967.fbd51279.chunk.js",
+    "static/js/531.4676657d.chunk.js": "/area59/static/js/531.4676657d.chunk.js",
+    "static/js/453.9855071c.chunk.js": "/area59/static/js/453.9855071c.chunk.js",
+    "static/js/55.330ddb58.chunk.js": "/area59/static/js/55.330ddb58.chunk.js",
+    "static/media/InterVariable-Italic.woff2": "/area59/static/media/InterVariable-Italic.e295f70fe3e2df296c7b.woff2",
+    "static/media/InterVariable.woff2": "/area59/static/media/InterVariable.a0e477f2f1f9d2376fde.woff2",
+    "static/media/spidey.jpg": "/area59/static/media/spidey.8d512498045d5a9b6dad.jpg",
+    "static/media/properties.jpg": "/area59/static/media/properties.cec493ce9974c22be8be.jpg",
+    "static/media/rtn.png": "/area59/static/media/rtn.e7c2396bc6afd42c057a.png",
+    "static/media/lego_block.webp": "/area59/static/media/lego_block.e1c3f7aefa2f05c8e17e.webp",
+    "static/media/usestate.png": "/area59/static/media/usestate.90f252580289f586509c.png",
+    "static/media/kondisi.png": "/area59/static/media/kondisi.84e84fdcb85cc1df8490.png",
+    "index.html": "/area59/index.html",
+    "main.9e384dc8.css.map": "/area59/static/css/main.9e384dc8.css.map",
+    "main.0f9001c8.js.map": "/area59/static/js/main.0f9001c8.js.map",
+    "207.3523d9fc.chunk.js.map": "/area59/static/js/207.3523d9fc.chunk.js.map",
+    "967.fbd51279.chunk.js.map": "/area59/static/js/967.fbd51279.chunk.js.map",
+    "531.4676657d.chunk.js.map": "/area59/static/js/531.4676657d.chunk.js.map",
+    "453.9855071c.chunk.js.map": "/area59/static/js/453.9855071c.chunk.js.map",
+    "55.330ddb58.chunk.js.map": "/area59/static/js/55.330ddb58.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9e384dc8.css",
+    "static/js/main.0f9001c8.js"
+  ]
+}
